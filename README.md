@@ -68,3 +68,9 @@ The raw sales data was sourced from the company’s data warehouse. Data transfo
 * Use the navigation pane on the left to switch between dashboards.
 * Filter by pizza category or date range to focus on specific segments.
 * Hover over charts for detailed tooltips and exact figures.
+
+---
+
+## Tableau Workbook
+
+You can access the Tableau packaged workbook (twbx) for this project **[here](https://github.com/Uche-anya/Pizza-Sales-Analytics-With-Tableau/blob/6f1f1ad241a63f494aa6d17361c6dea7e44820ab/Tableau%20Workbook/Pizza%20Sales%20Analysis_v2025.1.twbx)**.
